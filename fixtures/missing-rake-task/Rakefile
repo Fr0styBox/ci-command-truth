@@ -1,0 +1,3 @@
+task :lint do
+  puts "Lint passed"
+end

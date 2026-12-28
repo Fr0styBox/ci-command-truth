@@ -1,0 +1,7 @@
+task :lint do
+  puts "Lint passed"
+end
+
+task :test do
+  puts "Tests passed"
+end
